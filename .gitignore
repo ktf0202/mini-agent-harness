@@ -1,0 +1,15 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+
+# Runtime eval outputs
+runs/
